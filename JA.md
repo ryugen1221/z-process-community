@@ -14,7 +14,7 @@
 | レシピを探す | [高感度ノイズ低減](workflows/high-iso-clean.json) · [柔らかなフィルム調](workflows/soft-film.json) · [実行方法](#recipes) |
 | ツールを開発する | [モジュール一覧](#modules) · [API](API.md) · [サンプル](hello_pack) |
 
-**ダウンロードの前に**　コミュニティの ZIP にはレシピ、インターフェース、開発用サンプルが入っています。本体のインストーラーは現在非公開です。本体がなくてもレシピの閲覧、編集、共有はできます。
+**[Windows 版をダウンロード](https://github.com/ryugen1221/z-process-community/releases/download/workstation-1.7.0-community.1/ZProcess-1.7.0-win.3-x64.zip)**　·　**[macOS 版をダウンロード](https://github.com/ryugen1221/z-process-community/releases/download/workstation-1.7.0-community.1/ZProcess-1.7.0-macOS-arm64.zip)**
 
 新しいモジュールは現行版で動作を確認してからベータ版を提案します。同じ版を作者以外の一人が使って成功を報告すると、正式採用の審査に進めます。標準画面への追加は採用後に検討します。
 
@@ -28,16 +28,27 @@
 
 ## Z Process の使い方
 
+| **[Windows 版をダウンロード](https://github.com/ryugen1221/z-process-community/releases/download/workstation-1.7.0-community.1/ZProcess-1.7.0-win.3-x64.zip)** | **[macOS 版をダウンロード](https://github.com/ryugen1221/z-process-community/releases/download/workstation-1.7.0-community.1/ZProcess-1.7.0-macOS-arm64.zip)** |
+| --- | --- |
+| x64 · win.3 | Apple Silicon · macOS 14+ |
+| ポートレート・野鳥の静止画・モデル2種 | ポートレート・風景・野鳥・星空・AI モデル |
+| `安装全部模块.cmd` → `Z Process 工作站.exe` | `安装全部模块.command` → `Z Process Workstation 预览.app` |
+
+ZIP をすべて展開し、初回はインストーラーをダブルクリックしてから本体を開きます。どちらも Python 同梱で、GitHub へのログインや開発環境の準備は不要です。
+
+Windows 版は実機検証前です。[WebView2](https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download) がない場合は既定のブラウザーで開きます。Mac 版は未公証のため、起動がブロックされる場合があります。 [SHA256SUMS](https://github.com/ryugen1221/z-process-community/releases/download/workstation-1.7.0-community.1/SHA256SUMS)
+
 写真を読み込み、撮影ジャンルまたは基本ツールを選びます。階調、色、マスクを調整し、原画と比較して JPEG または 16 ビット TIFF で書き出します。
 
-- **Mac**（Apple Silicon、macOS 14 以降）では、全部入りを解凍し、アプリを移動する前に「安装全部模块.command」を実行します。
-- **Windows x64** では、解凍後に「安装全部模块.cmd」を実行し、「Z Process 工作站.exe」を開きます。専用ウィンドウには WebView2 が必要です。
 - **個別導入と更新**　本体を導入し、モジュール画面から対応する .zpm ファイルを選びます。再起動後にバージョンを確認し、旧版は保管してください。
 - **ローカル AI への依頼**　SHA256SUMS と互換性を確認し、選んだパックのみ導入します。ダウングレードや写真の送信はせず、再起動後に有効な版を確認します。
 
 <a id="recipes"></a>
 
 ### レシピの利用
+
+<details>
+<summary>開発者向け · コマンドでレシピを実行する場合は別途 Python 3 が必要です</summary>
 
 [コミュニティの ZIP](https://github.com/ryugen1221/z-process-community/archive/refs/heads/main.zip) を解凍して本体を起動します。解凍先でレシピを検証し、別のファイルに書き出します。photo.jpg は手元の写真のパスに置き換えてください。
 
@@ -49,6 +60,8 @@ python3 run.py workflows/soft-film.json --out exports photo.jpg
 Windows では `python3` の代わりに `py` を使えます。
 
 [レシピ](workflows)のダウンロードや手元での変更に申請は不要です。実行には別途対応するワークステーションが必要です。起動後に `python3 clients/zp_client.py tools` で機能を確認できます。[API の例](API.md) · [サンプルモジュール](hello_pack)
+
+</details>
 
 <a id="version"></a>
 
