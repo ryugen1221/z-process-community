@@ -109,3 +109,5 @@ Choose any of these today and another tomorrow. [Write a line in your own langua
 ## Testing and release
 
 Submit a Beta after testing your change and an existing workflow in the workstation. Include steps, results and rollback instructions. One successful reuse by someone else on the same revision qualifies it for maintainer review before stable release and UI integration. No photos are required. [Submit or review](https://github.com/ryugen1221/z-process-community/issues).
+
+Anyone can review a proposal or share test results. Only the project owner can invite and appoint reviewers, change their scope or revoke their appointment. Reviewers cannot delegate their role. Repository permissions are granted separately.
