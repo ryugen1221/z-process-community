@@ -14,7 +14,7 @@
 | レシピを探す | [高感度ノイズ低減](workflows/high-iso-clean.json) · [柔らかなフィルム調](workflows/soft-film.json) · [実行方法](#recipes) |
 | ツールを開発する | [モジュール一覧](#modules) · [API](API.md) · [サンプル](hello_pack) |
 
-**[Windows 版をダウンロード](https://github.com/ryugen1221/z-process-community/releases/download/workstation-1.7.0-community.1/ZProcess-1.7.0-win.3-x64.zip)**　·　**[macOS 版をダウンロード](https://github.com/ryugen1221/z-process-community/releases/download/workstation-1.7.0-community.1/ZProcess-1.7.0-macOS-arm64.zip)**
+**[Windows 版をダウンロード](https://github.com/ryugen1221/z-process-community/releases/download/workstation-1.7.0-r4/ZProcess-1.7.0-r4-Windows-x64.zip)**　·　**[macOS 版をダウンロード](https://github.com/ryugen1221/z-process-community/releases/download/workstation-1.7.0-r4/ZProcess-1.7.0-r4-macOS-arm64.zip)**
 
 新しいモジュールは現行版で動作を確認してからベータ版を提案します。同じ版を作者以外の一人が使って成功を報告すると、正式採用の審査に進めます。標準画面への追加は採用後に検討します。
 
@@ -28,15 +28,15 @@
 
 ## Z Process の使い方
 
-| **[Windows 版をダウンロード](https://github.com/ryugen1221/z-process-community/releases/download/workstation-1.7.0-community.1/ZProcess-1.7.0-win.3-x64.zip)** | **[macOS 版をダウンロード](https://github.com/ryugen1221/z-process-community/releases/download/workstation-1.7.0-community.1/ZProcess-1.7.0-macOS-arm64.zip)** |
+| **[Windows 版をダウンロード](https://github.com/ryugen1221/z-process-community/releases/download/workstation-1.7.0-r4/ZProcess-1.7.0-r4-Windows-x64.zip)** | **[macOS 版をダウンロード](https://github.com/ryugen1221/z-process-community/releases/download/workstation-1.7.0-r4/ZProcess-1.7.0-r4-macOS-arm64.zip)** |
 | --- | --- |
-| x64 · win.3 | Apple Silicon · macOS 14+ |
-| ポートレート・野鳥の静止画・モデル2種 | ポートレート・風景・野鳥・星空・AI モデル |
-| `安装全部模块.cmd` → `Z Process 工作站.exe` | `安装全部模块.command` → `Z Process Workstation 预览.app` |
+| x64 · R4 Beta | Apple Silicon · macOS 14+ |
+| ポートレート・風景・野鳥の静止画・星空・モデル2種 | ポートレート・風景・野鳥・星空・AI モデル |
+| `安装全部模块.cmd` → `Z Process.exe` | `安装全部模块.command` → `Z Process.app` |
 
 ZIP をすべて展開し、初回はインストーラーをダブルクリックしてから本体を開きます。どちらも Python 同梱で、GitHub へのログインや開発環境の準備は不要です。
 
-Windows 版は実機検証前です。[WebView2](https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download) がない場合は既定のブラウザーで開きます。Mac 版は未公証のため、起動がブロックされる場合があります。 [SHA256SUMS](https://github.com/ryugen1221/z-process-community/releases/download/workstation-1.7.0-community.1/SHA256SUMS)
+Windows 版は実機検証前です。[WebView2](https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download) がない場合は既定のブラウザーで開きます。Mac 版は未公証のため、起動がブロックされる場合があります。 [SHA256SUMS](https://github.com/ryugen1221/z-process-community/releases/download/workstation-1.7.0-r4/SHA256SUMS)
 
 写真を読み込み、撮影ジャンルまたは基本ツールを選びます。階調、色、マスクを調整し、原画と比較して JPEG または 16 ビット TIFF で書き出します。
 
@@ -69,7 +69,7 @@ Windows では `python3` の代わりに `py` を使えます。
 
 **Mac**　本体、撮影用パック 4 種、追加モデルパック 1 種。ポートレート 1.1.0 はほくろの軽減と眼鏡の色かぶり補正に対応。風景、野鳥、星空は 1.0.1 です。
 
-**Windows x64 · win.3**　本体、ポートレート、野鳥の静止画、モデルパック 2 種。風景と星空は含まれません。クロスチェック済みで、Windows 実機での確認はこれからです。
+**R4 Beta**　露出ブラケットとピクセルシフトの候補をまとめ、ピントが外れた可能性のある写真は別に表示します。選別は端末内で行い、自動削除はしません。AI チャットでは選択したサービスにプレビューと設定値が送られる場合があります。
 
 画面左上の署名をクリックすると言語を切り替えられます。見出しにカーソルを合わせるか、キーボードでフォーカスすると説明が表示されます。
 

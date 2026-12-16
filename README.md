@@ -14,7 +14,7 @@
 | 找一套修图方法 | [高 ISO 降噪](workflows/high-iso-clean.json) · [柔和胶片](workflows/soft-film.json) · [如何运行](#recipes) |
 | 开发自己的工具 | [浏览模块目录](#modules) · [开发接口](API.md) · [示例模块](hello_pack) |
 
-**[Windows 一键下载](https://github.com/ryugen1221/z-process-community/releases/download/workstation-1.7.0-community.1/ZProcess-1.7.0-win.3-x64.zip)**　·　**[macOS 一键下载](https://github.com/ryugen1221/z-process-community/releases/download/workstation-1.7.0-community.1/ZProcess-1.7.0-macOS-arm64.zip)**
+**[Windows 一键下载](https://github.com/ryugen1221/z-process-community/releases/download/workstation-1.7.0-r4/ZProcess-1.7.0-r4-Windows-x64.zip)**　·　**[macOS 一键下载](https://github.com/ryugen1221/z-process-community/releases/download/workstation-1.7.0-r4/ZProcess-1.7.0-r4-macOS-arm64.zip)**
 
 新模块先在当前工作站上自测，再提交社区试用。另一位使用者成功复用同一版本后，才进入正式收录审核。通过后才会考虑加入工作站的默认界面。
 
@@ -28,15 +28,15 @@ Z Process 这个名字取自 *The Process*。从按下快门到选定最后一�
 
 ## 怎么使用 Z Process？
 
-| **[Windows 一键下载](https://github.com/ryugen1221/z-process-community/releases/download/workstation-1.7.0-community.1/ZProcess-1.7.0-win.3-x64.zip)** | **[macOS 一键下载](https://github.com/ryugen1221/z-process-community/releases/download/workstation-1.7.0-community.1/ZProcess-1.7.0-macOS-arm64.zip)** |
+| **[Windows 一键下载](https://github.com/ryugen1221/z-process-community/releases/download/workstation-1.7.0-r4/ZProcess-1.7.0-r4-Windows-x64.zip)** | **[macOS 一键下载](https://github.com/ryugen1221/z-process-community/releases/download/workstation-1.7.0-r4/ZProcess-1.7.0-r4-macOS-arm64.zip)** |
 | --- | --- |
-| x64 · win.3 | Apple Silicon · macOS 14+ |
-| 人像、鸟类静态图、两套模型 | 人像、风光、鸟类、星空、AI 模型 |
-| `安装全部模块.cmd` → `Z Process 工作站.exe` | `安装全部模块.command` → `Z Process Workstation 预览.app` |
+| x64 · R4 Beta | Apple Silicon · macOS 14+ |
+| 人像、风光、鸟类静态图、星空、两套模型 | 人像、风光、鸟类、星空、AI 模型 |
+| `安装全部模块.cmd` → `Z Process.exe` | `安装全部模块.command` → `Z Process.app` |
 
 完整解压 ZIP，首次双击「安装全部模块」，完成后打开工作站。两个版本都内置 Python，无需登录 GitHub 或配置开发环境。
 
-Windows 尚待实机验证。缺少 [WebView2](https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download) 时会在默认浏览器中打开。Mac 版未经 Apple 公证，系统可能阻止启动。 [SHA256SUMS](https://github.com/ryugen1221/z-process-community/releases/download/workstation-1.7.0-community.1/SHA256SUMS)
+Windows 尚待实机验证。缺少 [WebView2](https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download) 时会在默认浏览器中打开。Mac 版未经 Apple 公证，系统可能阻止启动。 [SHA256SUMS](https://github.com/ryugen1221/z-process-community/releases/download/workstation-1.7.0-r4/SHA256SUMS)
 
 **使用工作站**　导入照片 → 选择题材或直接使用基础工具 → 调整影调、色彩和蒙版 → 对比原图 → 导出 JPG 或 16 位 TIFF。只装工作站也能完成基础修图。
 
@@ -78,7 +78,7 @@ Windows 可将 `python3` 换成 `py`。
 
 **Mac**　工作站、四个摄影包和一个可选 AI 模型包。人像 1.1.0 增加淡痣和镜片偏色校正。风光、鸟类、星空为 1.0.1。
 
-**Windows x64 · win.3**　工作站、人像、鸟类静态图和两套模型。风光与星空未包含在 Windows 包内。已通过本机交叉测试，Windows 实机结果待确认。
+**R4 Beta**　选片会把包围曝光和疑似像素位移分组。主体疑似失焦的照片只进「废片待选」，其余交给人工审核。选片在本机完成。侧栏对话可能向所选服务发送预览和参数。
 
 **界面更新**　题材签名常驻画布外，点击切换中英文。悬停或键盘聚焦标题查看说明。
 
