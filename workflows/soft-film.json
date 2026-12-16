@@ -1,0 +1,36 @@
+{
+  "format": "zprocess-workflow",
+  "version": 1,
+  "name": "柔和胶片",
+  "summary": "柔一点的影调、少量颗粒和柔晕。只用本体。",
+  "steps": [
+    {
+      "step": "core.tone",
+      "args": {
+        "tonal_contrast": -0.2,
+        "tonal_highlights": -0.15
+      }
+    },
+    {
+      "step": "core.color",
+      "args": {
+        "temperature": 0.1,
+        "saturation": -0.1
+      }
+    },
+    {
+      "step": "core.look",
+      "args": {
+        "grain": 0.2,
+        "glow": 0.15
+      }
+    },
+    {
+      "step": "core.export",
+      "args": {
+        "format": "jpg",
+        "quality": 95
+      }
+    }
+  ]
+}

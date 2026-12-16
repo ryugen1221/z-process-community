@@ -1,0 +1,10 @@
+name: 记录复用
+description: 用自己的环境验证同一版本，不必上传照片
+title: "[记录复用] "
+labels: ["reuse"]
+body:
+  - {"type": "textarea", "id": "field0", "attributes": {"label": "Beta 链接和测试版本"}, "validations": {"required": true}}
+  - {"type": "textarea", "id": "field1", "attributes": {"label": "系统和工作站版本"}, "validations": {"required": true}}
+  - {"type": "textarea", "id": "field2", "attributes": {"label": "使用场景、实际操作与输出结果"}, "validations": {"required": true}}
+  - {"type": "dropdown", "id": "result", "attributes": {"label": "结论", "options": ["复用成功", "复用失败", "需要进一步确认"]}, "validations": {"required": true}}
+  - {"type": "checkboxes", "id": "independent", "attributes": {"label": "独立复用", "options": [{"label": "我不是该版本的作者，已在自己的环境中实际运行。", "required": true}]}}

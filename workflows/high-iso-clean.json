@@ -1,0 +1,30 @@
+{
+  "format": "zprocess-workflow",
+  "version": 1,
+  "name": "高 ISO 干净直出",
+  "summary": "先降噪（主体少降），再轻提反差，导出 JPG。只用本体。",
+  "steps": [
+    {
+      "step": "core.denoise",
+      "args": {
+        "denoise": 0.35,
+        "denoise_method": "guided",
+        "denoise_region": "protect_subject"
+      }
+    },
+    {
+      "step": "core.tone",
+      "args": {
+        "tonal_contrast": 0.15,
+        "tonal_blacks": -0.1
+      }
+    },
+    {
+      "step": "core.export",
+      "args": {
+        "format": "jpg",
+        "quality": 95
+      }
+    }
+  ]
+}

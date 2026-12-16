@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.zpm
+.DS_Store
+endpoint.json
+.env

@@ -1,0 +1,10 @@
+name: 提交 Beta
+description: 作者已完成自测，申请社区试用
+title: "[提交 Beta] "
+labels: ["candidate"]
+body:
+  - {"type": "textarea", "id": "field0", "attributes": {"label": "题材、名称与作者"}, "validations": {"required": true}}
+  - {"type": "textarea", "id": "field1", "attributes": {"label": "版本或提交号、PR 链接"}, "validations": {"required": true}}
+  - {"type": "textarea", "id": "field2", "attributes": {"label": "工作站版本与系统"}, "validations": {"required": true}}
+  - {"type": "textarea", "id": "field3", "attributes": {"label": "复现步骤、预期与实际结果"}, "validations": {"required": true}}
+  - {"type": "textarea", "id": "field4", "attributes": {"label": "原有流程的回归结果和回退方法"}, "validations": {"required": true}}

@@ -1,0 +1,11 @@
+{
+  "id": "hello_subject",
+  "name": "示例 · 暖调",
+  "version": "0.1.0",
+  "api": 1,
+  "min_core": "1.7.0",
+  "kind": "subject",
+  "summary": "最小题材包示例：一个工作流步骤、一个 AI 工具、一条接口。",
+  "requires": [],
+  "subject": {"entry": "subject_hello", "scripts": [], "styles": [], "fragments": {}}
+}

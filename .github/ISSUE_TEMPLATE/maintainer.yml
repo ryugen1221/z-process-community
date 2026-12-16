@@ -1,0 +1,8 @@
+name: 申请参与维护
+description: 认领题材、文档或复测工作
+title: "[申请参与维护] "
+labels: ["maintainer"]
+body:
+  - {"type": "textarea", "id": "field0", "attributes": {"label": "希望维护的范围"}, "validations": {"required": true}}
+  - {"type": "textarea", "id": "field1", "attributes": {"label": "曾参与的评审、复测或贡献链接"}, "validations": {"required": true}}
+  - {"type": "textarea", "id": "field2", "attributes": {"label": "愿意承担的工作"}, "validations": {"required": true}}
