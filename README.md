@@ -14,7 +14,7 @@
 | 找一套修图方法 | [高 ISO 降噪](workflows/high-iso-clean.json) · [柔和胶片](workflows/soft-film.json) · [如何运行](#recipes) |
 | 开发自己的工具 | [浏览模块目录](#modules) · [开发接口](API.md) · [示例模块](hello_pack) |
 
-**下载前请注意**　这里的 ZIP 只含工作流、接口和开发示例。工作站安装包目前尚未公开。没有安装工作站也可以阅读、修改和分享配方。
+**[Windows 一键下载](https://github.com/ryugen1221/z-process-community/releases/download/workstation-1.7.0-community.1/ZProcess-1.7.0-win.3-x64.zip)**　·　**[macOS 一键下载](https://github.com/ryugen1221/z-process-community/releases/download/workstation-1.7.0-community.1/ZProcess-1.7.0-macOS-arm64.zip)**
 
 新模块先在当前工作站上自测，再提交社区试用。另一位使用者成功复用同一版本后，才进入正式收录审核。通过后才会考虑加入工作站的默认界面。
 
@@ -28,10 +28,18 @@ Z Process 这个名字取自 *The Process*。从按下快门到选定最后一�
 
 ## 怎么使用 Z Process？
 
+| **[Windows 一键下载](https://github.com/ryugen1221/z-process-community/releases/download/workstation-1.7.0-community.1/ZProcess-1.7.0-win.3-x64.zip)** | **[macOS 一键下载](https://github.com/ryugen1221/z-process-community/releases/download/workstation-1.7.0-community.1/ZProcess-1.7.0-macOS-arm64.zip)** |
+| --- | --- |
+| x64 · win.3 | Apple Silicon · macOS 14+ |
+| 人像、鸟类静态图、两套模型 | 人像、风光、鸟类、星空、AI 模型 |
+| `安装全部模块.cmd` → `Z Process 工作站.exe` | `安装全部模块.command` → `Z Process Workstation 预览.app` |
+
+完整解压 ZIP，首次双击「安装全部模块」，完成后打开工作站。两个版本都内置 Python，无需登录 GitHub 或配置开发环境。
+
+Windows 尚待实机验证。缺少 [WebView2](https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download) 时会在默认浏览器中打开。Mac 版未经 Apple 公证，系统可能阻止启动。 [SHA256SUMS](https://github.com/ryugen1221/z-process-community/releases/download/workstation-1.7.0-community.1/SHA256SUMS)
+
 **使用工作站**　导入照片 → 选择题材或直接使用基础工具 → 调整影调、色彩和蒙版 → 对比原图 → 导出 JPG 或 16 位 TIFF。只装工作站也能完成基础修图。
 
-- **Mac 完整包**　Apple Silicon，macOS 14 及以上。解压后先运行「安装全部模块.command」，再移动并打开工作站。
-- **Windows x64 完整包**　解压后运行「安装全部模块.cmd」，再打开「Z Process 工作站.exe」。独立窗口需要 WebView2。
 - **按需安装或更新**　先安装工作站 Core。解压对应平台的模块包，在「模块 → 从文件安装」中选择 `.zpm`，重启后确认版本和启用状态。保留原安装包便于回退。
 - **交给本机 AI 助手**　把已取得的安装包和下面这段话一起交给助手。
 
@@ -41,6 +49,9 @@ Z Process 这个名字取自 *The Process*。从按下快门到选定最后一�
 
 ### 使用社区工作流
 
+<details>
+<summary>开发者选项 · 用命令行运行配方，需另装 Python 3</summary>
+
 [下载社区文件 ZIP](https://github.com/ryugen1221/z-process-community/archive/refs/heads/main.zip) 包含配方、客户端和开发示例。解压后打开本机工作站，在社区文件夹中运行下方命令。第一条只检查配方，第二条把处理结果另存到 exports。将 photo.jpg 换成自己的文件路径。
 
 ```sh
@@ -49,6 +60,8 @@ python3 run.py workflows/soft-film.json --out exports photo.jpg
 ```
 
 Windows 可将 `python3` 换成 `py`。
+
+</details>
 
 [开发接口与 MCP](API.md) · [示例模块](hello_pack)
 

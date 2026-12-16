@@ -14,7 +14,7 @@
 | Find a workflow | [High ISO](workflows/high-iso-clean.json) · [Soft film](workflows/soft-film.json) · [Run a recipe](#recipes) |
 | Build a tool | [Module index](#modules) · [API](API.md) · [Sample module](hello_pack) |
 
-**Before downloading**　The community ZIP contains workflows, interfaces and examples. Workstation installers are still private. You can read, change and share recipes without installing the app.
+**[Download for Windows](https://github.com/ryugen1221/z-process-community/releases/download/workstation-1.7.0-community.1/ZProcess-1.7.0-win.3-x64.zip)**　·　**[Download for macOS](https://github.com/ryugen1221/z-process-community/releases/download/workstation-1.7.0-community.1/ZProcess-1.7.0-macOS-arm64.zip)**
 
 Test a new module with the current workstation before submitting a Beta. Once another person successfully uses that revision, it qualifies for review. Only accepted modules can be considered for the default interface.
 
@@ -28,16 +28,27 @@ When the technical side of editing gets in the way of what you want to express, 
 
 ## How do I use Z Process?
 
+| **[Download for Windows](https://github.com/ryugen1221/z-process-community/releases/download/workstation-1.7.0-community.1/ZProcess-1.7.0-win.3-x64.zip)** | **[Download for macOS](https://github.com/ryugen1221/z-process-community/releases/download/workstation-1.7.0-community.1/ZProcess-1.7.0-macOS-arm64.zip)** |
+| --- | --- |
+| x64 · win.3 | Apple Silicon · macOS 14+ |
+| Portraits, bird stills and two model packs | Portraits, landscapes, birds, night skies and AI models |
+| `安装全部模块.cmd` → `Z Process 工作站.exe` | `安装全部模块.command` → `Z Process Workstation 预览.app` |
+
+Extract the entire ZIP. Double-click the installer once, then open the app. Both bundles include Python. No GitHub account or development tools required.
+
+Windows hardware testing is pending. Without [WebView2](https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download), the app opens in your browser. The Mac app is not notarized and macOS may block it. [SHA256SUMS](https://github.com/ryugen1221/z-process-community/releases/download/workstation-1.7.0-community.1/SHA256SUMS)
+
 Import a photo, choose a subject or use the core tools, adjust tone, color and masks, compare with the original and export JPEG or 16-bit TIFF.
 
-- **Mac** (Apple Silicon, macOS 14+). Extract the full bundle. Run `安装全部模块.command` before moving and opening the app.
-- **Windows x64**. Extract the bundle, run `安装全部模块.cmd`, then open `Z Process 工作站.exe`. The desktop window requires WebView2.
 - **Individual packs**. Install Core first. In Modules, install each compatible .zpm from file and restart. Keep the previous package for rollback.
 - **Local AI assistant**. Ask it to verify SHA256SUMS and compatibility, install only selected packs, avoid downgrades and check the active versions after restarting. Keep photos local.
 
 <a id="recipes"></a>
 
 ### Community workflows
+
+<details>
+<summary>Developer option · Run recipes from a terminal with a separate Python 3 installation</summary>
 
 [Download the community ZIP](https://github.com/ryugen1221/z-process-community/archive/refs/heads/main.zip). Extract it and launch your workstation. In the extracted directory, check the recipe first, then export a copy. Replace photo.jpg with your file path.
 
@@ -49,6 +60,8 @@ python3 run.py workflows/soft-film.json --out exports photo.jpg
 On Windows, use `py` instead of `python3`.
 
 Download or adapt the [recipes](workflows) without applying. Running them requires a compatible local workstation, distributed separately. Start the app and run `python3 clients/zp_client.py tools`. See the [API examples](API.md) and [sample module](hello_pack).
+
+</details>
 
 <a id="version"></a>
 
