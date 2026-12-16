@@ -2,17 +2,29 @@
 
 [中文](README.md) · [日本語](JA.md)
 
-**Z Process is the photography workstation. This is its public community.** Recipes, developer tools and examples are public. Workstation installers are currently private.
-
 ## What is Z Process?
 
-Z Process is a modular photography workstation designed for an open-source community. It brings native AI interfaces, editing tools and reusable workflows together so you can adapt your edits to the subject, the framing and the conditions you shot in.
+**Z Process is a modular photography workstation you install on your computer.** It comes with masks, tone curves, color adjustments and export tools. Add the Birds module to detect a subject and enhance feather detail, or Astro to align and stack night sky exposures.
+
+**You’re looking at Z Process Community.** Photographers and developers share editing methods and build modules here. A workflow saves a sequence of steps such as denoising, color grading and export. You can reuse a workflow on your own photographs and adapt it.
+
+| I want to | Start here |
+| --- | --- |
+| Edit photos | [Using the workstation](#use) · [Current version](#version) |
+| Find a workflow | [High ISO](workflows/high-iso-clean.json) · [Soft film](workflows/soft-film.json) · [Run a recipe](#recipes) |
+| Build a tool | [Module index](#modules) · [API](API.md) · [Sample module](hello_pack) |
+
+**Before downloading**　The community ZIP contains workflows, interfaces and examples. Workstation installers are still private. You can read, change and share recipes without installing the app.
+
+Test a new module with the current workstation before submitting a Beta. Once another person successfully uses that revision, it qualifies for review. Only accepted modules can be considered for the default interface.
 
 ## Why Z Process?
 
 The name comes from *The Process*. Between pressing the shutter and choosing the final photograph, you make a series of decisions that are yours alone.
 
 When the technical side of editing gets in the way of what you want to express, it helps to see how another photographer approached a similar problem. We want to make it easy to share those workflows and adapt them to your own photographs.
+
+<a id="use"></a>
 
 ## How do I use Z Process?
 
@@ -22,6 +34,8 @@ Import a photo, choose a subject or use the core tools, adjust tone, color and m
 - **Windows x64**. Extract the bundle, run `安装全部模块.cmd`, then open `Z Process 工作站.exe`. The desktop window requires WebView2.
 - **Individual packs**. Install Core first. In Modules, install each compatible .zpm from file and restart. Keep the previous package for rollback.
 - **Local AI assistant**. Ask it to verify SHA256SUMS and compatibility, install only selected packs, avoid downgrades and check the active versions after restarting. Keep photos local.
+
+<a id="recipes"></a>
 
 ### Community workflows
 
@@ -35,6 +49,8 @@ python3 run.py workflows/soft-film.json --out exports photo.jpg
 On Windows, use `py` instead of `python3`.
 
 Download or adapt the [recipes](workflows) without applying. Running them requires a compatible local workstation, distributed separately. Start the app and run `python3 clients/zp_client.py tools`. See the [API examples](API.md) and [sample module](hello_pack).
+
+<a id="version"></a>
 
 ## Current version · Z Process 1.7.0
 
@@ -52,6 +68,8 @@ Click the persistent signature to switch languages. Hover over or focus a headin
 | Birds | [Detection and upscaling models, shared denoising](roadmap/en/birds.md) | Install Birds on its own and use Core denoising | Preserving feather detail against noisy backgrounds |
 | Astro | [Analysis, stacking, 16-bit export and processing logs](roadmap/en/astro.md) | Analyze and stack exposures without installing Birds | Preserving faint stars and foregrounds |
 | AI models | [SCUNet denoising and SwinIR upscaling](roadmap/en/models.md) | Install denoising and upscaling models separately from Core | Comparing detail loss across scenes |
+
+<a id="modules"></a>
 
 ## Development index
 
