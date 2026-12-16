@@ -119,9 +119,11 @@ Windows 可将 `python3` 换成 `py`。
 
 - **作者**　装回原工作站，跑通新功能和一条原有流程，没有报错后，[提交 Beta](https://github.com/ryugen1221/z-process-community/issues/new?template=beta.yml)。
 - **使用者**　[查看可测试版本](https://github.com/ryugen1221/z-process-community/issues?q=is%3Aissue+label%3Abeta)，用自己的素材试一次，[记录复用结果](https://github.com/ryugen1221/z-process-community/issues/new?template=reuse.yml)。不必上传照片。
-- **维护者**　同一版有一位非作者成功复用，且没有未解决的阻断问题，就可审核正式收录。通过审核的版本才可接入正式界面。
+- **正式收录**　同一版有一位非作者成功复用，且没有未解决的阻断问题，就可审核正式收录。通过审核的版本才可接入正式界面。
 
-[申请参与题材维护](https://github.com/ryugen1221/z-process-community/issues/new?template=maintainer.yml) · [最小模块](hello_pack) · [本机客户端](clients)
+任何人都可以参与评审。正式审核员由项目所有者亲自邀请并授权。
+
+[参与评审](CONTRIBUTING.md#参与评审) · [最小模块](hello_pack) · [本机客户端](clients)
 
 如果有一天，你从这里学会一种调色方法，过了一段时间，又发现了它的不足。
 
