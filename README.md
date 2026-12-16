@@ -2,6 +2,8 @@
 
 [English](EN.md) · [日本語](JA.md) · [开发接口](API.md) · [参与与发布](CONTRIBUTING.md)
 
+**Z Process 是摄影工作站，Z Process Community 是它的公开社区。** 这里可以下载工作流、查看开发接口、提交自己的改进。工作站安装包目前仅在私有仓库提供。
+
 ## 什么是 Z Process？
 
 Z Process 是一个以摄影工作站为基础、面向开源社区的模块化平台。它将 AI 原生接口、修图工具和可复用的工作流集成在一起，让不同题材、景别和拍摄环境下的后期处理更顺手。
@@ -14,14 +16,71 @@ Z Process 这个名字取自 *The Process*。从按下快门到选定最后一�
 
 ## 怎么使用 Z Process？
 
-工作站是运行工作流和加载模块的基础。人像、风光、鸟类、星空等题材可以按需扩展。已有工作站的开发者可从[本机接口](API.md)或[示例模块](hello_pack)开始。
+**使用工作站**　导入照片 → 选择题材或直接使用基础工具 → 调整影调、色彩和蒙版 → 对比原图 → 导出 JPG 或 16 位 TIFF。只装工作站也能完成基础修图。
+
+- **Mac 完整包**　Apple Silicon，macOS 14 及以上。解压后先运行「安装全部模块.command」，再移动并打开工作站。
+- **Windows x64 完整包**　解压后运行「安装全部模块.cmd」，再打开「Z Process 工作站.exe」。独立窗口需要 WebView2。
+- **按需安装或更新**　先安装工作站 Core。解压对应平台的模块包，在「模块 → 从文件安装」中选择 `.zpm`，重启后确认版本和启用状态。保留原安装包便于回退。
+- **交给本机 AI 助手**　把已取得的安装包和下面这段话一起交给助手。
+
+> 请核对本机平台、模块版本和官方 SHA256SUMS。只安装我选中的兼容模块，同版跳过，不降级。重启后确认模块已启用。不要覆盖原片或上传照片。
+
+### 使用社区工作流
+
+[下载社区文件 ZIP](https://github.com/ryugen1221/z-process-community/archive/refs/heads/main.zip) 包含配方、客户端和开发示例。解压后打开本机工作站，在社区文件夹中运行下方命令。第一条只检查配方，第二条把处理结果另存到 exports。将 photo.jpg 换成自己的文件路径。
+
+```sh
+python3 run.py workflows/soft-film.json
+python3 run.py workflows/soft-film.json --out exports photo.jpg
+```
+
+Windows 可将 `python3` 换成 `py`。
+
+[开发接口与 MCP](API.md) · [示例模块](hello_pack)
 
 | 工作流 | 调整内容 | 操作 |
 | --- | --- | --- |
 | [高 ISO 降噪](workflows/high-iso-clean.json) | 降噪、影调、导出 | [修改副本](https://github.com/ryugen1221/z-process-community/edit/main/workflows/high-iso-clean.json) |
 | [柔和胶片](workflows/soft-film.json) | 降低反差、调色、加入颗粒与柔晕 | [修改副本](https://github.com/ryugen1221/z-process-community/edit/main/workflows/soft-film.json) |
 
-这是两份附带的接口示例。下载、使用和修改自己的副本无需申请。运行完整工作流需要本机已有兼容的 Z Process 工作站。此仓库不提供工作站安装包或四个题材包的实现。
+下载、使用和修改自己的副本无需申请。
+
+## 当前版本 · Z Process 1.7.0
+
+**Mac**　工作站、四个摄影包和一个可选 AI 模型包。人像 1.1.0 增加淡痣和镜片偏色校正。风光、鸟类、星空为 1.0.1。
+
+**Windows x64 · win.3**　工作站、人像、鸟类静态图和两套模型。风光与星空未包含在 Windows 包内。已通过本机交叉测试，Windows 实机结果待确认。
+
+**界面更新**　题材签名常驻画布外，点击切换中英文。悬停或键盘聚焦标题查看说明。
+
+| 组件 | 点击查看已有功能 | 1.7.0 新增功能 | 目前待开发 |
+|---|---|---|---|
+| 工作站 | [蒙版、曲线、色彩、降噪、预览与导出](roadmap/zh/platform.md) | 工作站可独立运行，未安装题材包时仍可修图和导出 | 自动翻译、跨题材工具复用 |
+| 人像 | [人脸识别、唇色调整](roadmap/zh/portrait.md) | 人像工作流可单独安装，按需加载 | 环境人像的现场光保护 |
+| 风光 | [黑白预设、灰阶输出](roadmap/zh/landscape.md) | 黑白处理可作为独立步骤接入工作流 | 城市夜景中的反光与车灯分离 |
+| 鸟类 | [鸟类检测与超分模型、共用降噪](roadmap/zh/birds.md) | 鸟类包可独立安装，直接调用工作站降噪 | 羽毛细节保留与背景降噪优化 |
+| 星空 | [分析、叠加、16 位导出与处理记录](roadmap/zh/astro.md) | 星空分析与叠加可独立运行，无需安装鸟类包 | 暗星保留与地景边缘保护 |
+| AI 模型 | [SCUNet 降噪、SwinIR 超分](roadmap/zh/models.md) | 降噪与超分模型独立打包，可按需安装 | 不同场景下的细节损失评估 |
+
+## 开发目录
+
+点击名称，查看已实现、开发中和目标功能，再按具体场景展开。
+
+1. [工作站平台](roadmap/zh/platform.md) · UI、动画、模块管理与接口
+   - [极简模式 · 一键修图](roadmap/zh/simple.md) · 待开发
+2. [AI 模型与算法](roadmap/zh/models.md) · 降噪、超分、蒙版与局部计算
+3. [色彩方案与共享调色台](roadmap/zh/color.md) · 待开发
+4. **摄影场景**
+   - [人像](roadmap/zh/portrait.md) · 环境人像、室内人像、人像特写
+   - [风光](roadmap/zh/landscape.md) · 城市夜景、极地雪景、山岳远景
+   - [鸟类](roadmap/zh/birds.md) · 栖鸟特写、林间远摄
+   - [星空](roadmap/zh/astro.md) · 星野广角、带地景的星空
+
+### 署名与创作约定
+
+- 每份调色配方发布时必须署名，可用昵称。改编保留原作者和来源，另署改编者。
+- 一级目录仅由最初开发者撰写定调原文，定稿后原样保留。后续可另署名追加操作流程。
+- 二级场景的开发者可以写一句寄语、设计菜单。建议允许自定义本场景的界面，保留统一的返回、撤销与导出入口。界面定制仍在提案阶段。
 
 ## 你按下快门的那一刻
 
