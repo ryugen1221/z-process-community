@@ -14,7 +14,7 @@
 | Find a workflow | [High ISO](workflows/high-iso-clean.json) · [Soft film](workflows/soft-film.json) · [Run a recipe](#recipes) |
 | Build a tool | [Module index](#modules) · [API](API.md) · [Sample module](hello_pack) |
 
-**[Download for Windows](https://github.com/ryugen1221/z-process-community/releases/download/workstation-1.7.0-community.1/ZProcess-1.7.0-win.3-x64.zip)**　·　**[Download for macOS](https://github.com/ryugen1221/z-process-community/releases/download/workstation-1.7.0-community.1/ZProcess-1.7.0-macOS-arm64.zip)**
+**[Download for Windows](https://github.com/ryugen1221/z-process-community/releases/download/workstation-1.7.0-r4/ZProcess-1.7.0-r4-Windows-x64.zip)**　·　**[Download for macOS](https://github.com/ryugen1221/z-process-community/releases/download/workstation-1.7.0-r4/ZProcess-1.7.0-r4-macOS-arm64.zip)**
 
 Test a new module with the current workstation before submitting a Beta. Once another person successfully uses that revision, it qualifies for review. Only accepted modules can be considered for the default interface.
 
@@ -28,15 +28,15 @@ When the technical side of editing gets in the way of what you want to express, 
 
 ## How do I use Z Process?
 
-| **[Download for Windows](https://github.com/ryugen1221/z-process-community/releases/download/workstation-1.7.0-community.1/ZProcess-1.7.0-win.3-x64.zip)** | **[Download for macOS](https://github.com/ryugen1221/z-process-community/releases/download/workstation-1.7.0-community.1/ZProcess-1.7.0-macOS-arm64.zip)** |
+| **[Download for Windows](https://github.com/ryugen1221/z-process-community/releases/download/workstation-1.7.0-r4/ZProcess-1.7.0-r4-Windows-x64.zip)** | **[Download for macOS](https://github.com/ryugen1221/z-process-community/releases/download/workstation-1.7.0-r4/ZProcess-1.7.0-r4-macOS-arm64.zip)** |
 | --- | --- |
-| x64 · win.3 | Apple Silicon · macOS 14+ |
-| Portraits, bird stills and two model packs | Portraits, landscapes, birds, night skies and AI models |
-| `安装全部模块.cmd` → `Z Process 工作站.exe` | `安装全部模块.command` → `Z Process Workstation 预览.app` |
+| x64 · R4 Beta | Apple Silicon · macOS 14+ |
+| Portraits, landscapes, bird stills, night skies and two model packs | Portraits, landscapes, birds, night skies and AI models |
+| `安装全部模块.cmd` → `Z Process.exe` | `安装全部模块.command` → `Z Process.app` |
 
 Extract the entire ZIP. Double-click the installer once, then open the app. Both bundles include Python. No GitHub account or development tools required.
 
-Windows hardware testing is pending. Without [WebView2](https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download), the app opens in your browser. The Mac app is not notarized and macOS may block it. [SHA256SUMS](https://github.com/ryugen1221/z-process-community/releases/download/workstation-1.7.0-community.1/SHA256SUMS)
+Windows hardware testing is pending. Without [WebView2](https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download), the app opens in your browser. The Mac app is not notarized and macOS may block it. [SHA256SUMS](https://github.com/ryugen1221/z-process-community/releases/download/workstation-1.7.0-r4/SHA256SUMS)
 
 Import a photo, choose a subject or use the core tools, adjust tone, color and masks, compare with the original and export JPEG or 16-bit TIFF.
 
@@ -69,7 +69,7 @@ Download or adapt the [recipes](workflows) without applying. Running them requir
 
 **Mac** includes four subject packs and one optional model pack. Portrait 1.1.0 adds mole reduction and lens tint correction. Landscape, Birds and Astro are at 1.0.1.
 
-**Windows x64 · win.3** includes Portrait, Birds for still images and two model packs. Landscape and Astro are Mac-only in this build. Cross-checks passed. Native Windows testing is pending.
+**R4 Beta**　Culling groups exposure brackets and likely pixel shifts. Possible focus misses go to a separate review queue. No photos are deleted automatically. Culling runs locally. AI chat may send previews and settings to your provider.
 
 Click the persistent signature to switch languages. Hover over or focus a heading for help.
 
